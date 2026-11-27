@@ -1,0 +1,41 @@
+[
+ {
+  "partner_id": 8,
+  "name": "BKT 27 cable-drum trailer",
+  "category": "rental",
+  "description": "Standard or with drum drive; also sold as new unit.",
+  "unit": "week",
+  "typical_price_note": "Rental €295/week standard, €380/week drumdrive; purchase €17,500 / €25,000.",
+  "id": 18,
+  "created_at": "2026-09-01 11:19:25.007395",
+  "updated_at": "2026-09-01 11:19:25.007395",
+  "is_active": 1,
+  "notes": ""
+ },
+ {
+  "partner_id": 8,
+  "name": "BKT 60 cable-drum trailer",
+  "category": "rental",
+  "description": "Larger cable trailer for energy projects.",
+  "unit": "week",
+  "typical_price_note": "€695 / week (quoted 2026).",
+  "id": 19,
+  "created_at": "2026-09-01 11:19:25.007395",
+  "updated_at": "2026-09-01 11:19:25.007395",
+  "is_active": 1,
+  "notes": ""
+ },
+ {
+  "partner_id": 8,
+  "name": "Winch 3t",
+  "category": "rental",
+  "description": "3-ton winch rental.",
+  "unit": "week",
+  "typical_price_note": "€1,200 / week (quoted 2026).",
+  "id": 20,
+  "created_at": "2026-09-01 11:19:25.007395",
+  "updated_at": "2026-09-01 11:19:25.007395",
+  "is_active": 1,
+  "notes": ""
+ }
+]
